@@ -1,3 +1,5 @@
 {
-  "contributors": []
+  "contributors": [],
+  "message": "This pull request cannot be merged because {{usersWithoutCLA}} have not signed the Samtendo Contributor Licence Agreement. Please reply with the following: I, [username], agree to all the terms outlined in the Contributor Licence Agreement, which can be found at https://github.com/SamtendoNetwork/NewLicence/blob/main/NL1/LICENCE",
+  "label": "cla-signed"
 }
